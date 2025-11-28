@@ -2,3 +2,4 @@
 target/
 dbt_packages/
 logs/
+yellow_tripdata_2023-01.parquet
